@@ -573,11 +573,10 @@ def render_live_replay(art: dict[str, Any]) -> None:
             if win_alerts.empty:
                 st.info("No alert triggered in this 48-hour replay window.")
             else:
-                st.dataframe(
-                    win_alerts[["timestamp", "risk", "duration_high_hours"]].round(4),
-                    hide_index=True,
-                    **_DF_KW,
-                )
+                win_show = win_alerts[["timestamp", "risk", "duration_high_hours"]].copy()
+                win_show["risk"] = win_show["risk"].round(4)
+                win_show["duration_high_hours"] = win_show["duration_high_hours"].round(2)
+                st.dataframe(win_show, hide_index=True, **_DF_KW)
 
     if st.session_state.replay_playing:
         if cur_idx + speed < len(scored):
