@@ -561,4 +561,10 @@ def run_data_pipeline(config: dict[str, Any]) -> tuple[pd.DataFrame, pd.DataFram
     full_log = save_processed_outputs(
         features_df, events_df, cleaning_log, gap_log, feature_log, config
     )
+    # Save a small real 360-row raw-layout sample slice (~200 KB) for the Upload page
+    sample_path = resolve_path("data/processed/sample_sensor_slice.csv")
+    if len(raw_df) >= 141150:
+        raw_df.iloc[140790:141150].to_csv(sample_path, index=False)
+    else:
+        raw_df.iloc[: min(360, len(raw_df))].to_csv(sample_path, index=False)
     return features_df, events_df, feature_cols, full_log
