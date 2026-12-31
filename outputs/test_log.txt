@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\raksh\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\raksh\OneDrive\Desktop\project 2
+plugins: anyio-4.13.0
+collecting ... collected 10 items
+
+tests/test_pipeline.py::test_no_future_leakage PASSED                    [ 10%]
+tests/test_pipeline.py::test_broken_and_recovering_excluded PASSED       [ 20%]
+tests/test_pipeline.py::test_labels_and_censoring_on_fixture PASSED      [ 30%]
+tests/test_pipeline.py::test_episode_splits_disjoint_and_holdout_untouched PASSED [ 40%]
+tests/test_pipeline.py::test_alert_cooldown_merges_alerts PASSED         [ 50%]
+tests/test_pipeline.py::test_technician_hour_cap_never_exceeded PASSED   [ 60%]
+tests/test_pipeline.py::test_config_variant_changes_results PASSED       [ 70%]
+tests/test_pipeline.py::test_sensor_dropout_still_scores_with_warning PASSED [ 80%]
+tests/test_pipeline.py::test_upload_validation_errors PASSED             [ 90%]
+tests/test_pipeline.py::test_deployment_file_sizes_and_outputs PASSED    [100%]
+
+============================== warnings summary ===============================
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\raksh\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 10 passed, 1 warning in 5.85s ========================

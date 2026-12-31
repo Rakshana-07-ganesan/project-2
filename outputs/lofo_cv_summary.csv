@@ -1,4 +1,4 @@
 model,folds,total_failures_across_folds,failures_detected_total,pr_auc_mean,pr_auc_std,pr_auc_min,pr_auc_max,roc_auc_mean,roc_auc_std,false_alarms_per_day_mean,false_alarms_per_day_std,lead_time_hours_mean
-A: Usage-Age Baseline,7,7,0,0.1024,0.0602,0.0236,0.1809,0.57,0.1794,0.3549,0.7895,
-B: Classifier,7,7,2,0.1066,0.1406,0.0081,0.4335,0.4179,0.2011,1.0828,1.1958,6.34
-C: IsolationForest Anomaly,7,7,1,0.1077,0.121,0.01,0.3945,0.4546,0.3016,1.0429,0.8501,6.33
+A: Usage-Age Baseline,7,7,0,0.0893,0.0642,0.021,0.1809,0.5114,0.1648,0.3549,0.7895,
+B: Classifier,7,7,2,0.1095,0.1411,0.0077,0.4303,0.4033,0.2327,1.0904,1.2671,7.34
+C: IsolationForest Anomaly,7,7,2,0.0974,0.0967,0.0097,0.3226,0.4529,0.3115,1.1442,0.7768,3.17

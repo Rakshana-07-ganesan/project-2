@@ -1,4 +1,4 @@
 scope,policy,inspections_done,hours_used,failures_with_opportunity_1h,failures_missed,total_failures,unnecessary_inspections,wasted_hours,estimated_labor_cost_usd,estimated_missed_fault_cost_usd,estimated_total_cost_usd
 holdout,1. Fixed Calendar (every 7d),2,3.0,0,1,1,2,3.0,180.0,2500.0,2680.0
 holdout,2. Age-Based Baseline,64,96.0,1,0,1,62,93.0,5760.0,0.0,5760.0
-holdout,3. Model Alerts (Risk-Prioritized),11,16.5,0,1,1,11,16.5,990.0,2500.0,3490.0
+holdout,3. Model Alerts (Risk-Prioritized),12,18.0,0,1,1,12,18.0,1080.0,2500.0,3580.0

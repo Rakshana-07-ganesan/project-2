@@ -1,4 +1,4 @@
 scope,policy,inspections_done,hours_used,failures_with_opportunity_1h,failures_missed,total_failures,unnecessary_inspections,wasted_hours,estimated_labor_cost_usd,estimated_missed_fault_cost_usd,estimated_total_cost_usd
 lofo_all_7_runs,1. Fixed Calendar (every 7d),11,16.5,0,7,7,11,16.5,990.0,17500.0,18490.0
 lofo_all_7_runs,2. Age-Based Baseline,47,70.5,0,7,7,47,70.5,4230.0,17500.0,21730.0
-lofo_all_7_runs,3. Model Alerts (Risk-Prioritized),144,216.0,2,5,7,141,211.5,12960.0,12500.0,25460.0
+lofo_all_7_runs,3. Model Alerts (Risk-Prioritized),159,238.5,2,5,7,156,234.0,14310.0,12500.0,26810.0
