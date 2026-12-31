@@ -830,8 +830,8 @@ def render_inspection_planner(art: dict[str, Any]) -> None:
     st.info(
         f"**Visible Assumptions (NFR-02):** Technician hours per inspection = **{insp_hrs:.2f} h (ASSUMPTION)** | "
         f"Daily budget cap = **{tech_cap:.1f} h/day** | "
-        f"Illustrative labor cost = **\${cfg.get('cost_per_technician_hour_usd', 60):.0f}/h (ASSUMPTION)** | "
-        f"Illustrative unscheduled fault cost = **\${cfg.get('cost_per_missed_fault_usd', 2500):.0f}/fault (ASSUMPTION)**. "
+        f"Illustrative labor cost = **\\${cfg.get('cost_per_technician_hour_usd', 60):.0f}/h (ASSUMPTION)** | "
+        f"Illustrative unscheduled fault cost = **\\${cfg.get('cost_per_missed_fault_usd', 2500):.0f}/fault (ASSUMPTION)**. "
         "Inspections create an *inspection opportunity* (>=1h before fault) — we never claim failures are prevented."
     )
 
@@ -877,9 +877,9 @@ def render_inspection_planner(art: dict[str, Any]) -> None:
                         <div><b>Failures Missed:</b> {int(row['failures_missed'])}</div>
                         <div><b>Unnecessary Inspections:</b> {int(row['unnecessary_inspections'])} ({row['wasted_hours']} wasted h)</div>
                         <hr style="border-color:rgba(232,241,242,0.12); margin:10px 0;">
-                        <div><b>Est. Labor Cost:</b> \${row['estimated_labor_cost_usd']:,.0f}</div>
-                        <div><b>Est. Missed-Fault Cost:</b> \${row['estimated_missed_fault_cost_usd']:,.0f}</div>
-                        <div style="font-size:1.05rem; margin-top:4px;"><b>Est. Total:</b> \${row['estimated_total_cost_usd']:,.0f}</div>
+                        <div><b>Est. Labor Cost:</b> &#36;{row['estimated_labor_cost_usd']:,.0f}</div>
+                        <div><b>Est. Missed-Fault Cost:</b> &#36;{row['estimated_missed_fault_cost_usd']:,.0f}</div>
+                        <div style="font-size:1.05rem; margin-top:4px;"><b>Est. Total:</b> &#36;{row['estimated_total_cost_usd']:,.0f}</div>
                     </div>
                     """,
                     unsafe_allow_html=True,
