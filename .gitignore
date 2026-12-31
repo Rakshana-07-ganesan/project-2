@@ -1,0 +1,18 @@
+# Raw data is excluded (too large for GitHub; downloaded locally via Kaggle)
+data/raw/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environments & OS
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,31 @@
+# Workshop Machine Failure Forecaster (ML-10) Configuration
+# Changing horizon_hours, technician_hours_per_day, or other parameters
+# and running `python run_all.py` updates all features, models, metrics, and schedules.
+
+horizon_hours: 12                  # Prediction window: fault expected within next H hours
+resample_minutes: 10               # Resampling interval in minutes
+short_gap_fill_hours: 1            # Forward-fill gaps only up to this duration (hours)
+alert_cooldown_hours: 6            # Merge consecutive alerts closer than this (hours)
+technician_hours_per_day: 8.0      # Daily cap on technician inspection hours
+inspection_hours_per_alert: 1.5    # ASSUMPTION: technician hours spent per inspection
+withheld_failure_index: -1         # -1 = last failure run held out (0-based index also supported)
+random_seed: 42                    # Reproducibility seed
+max_false_alarms_per_day: 1.0      # Validation target ceiling for threshold selection
+
+# Operational & simulation assumptions (displayed in UI and docs)
+calendar_interval_days: 7          # Fixed calendar inspection interval (days) for Policy 1
+age_threshold_hours: 500.0         # Operating-hours threshold fallback if empirical rate unavailable
+min_lead_time_hours: 1.0           # Minimum lead time (hours before fault) for valid inspection opportunity
+cost_per_technician_hour_usd: 60.0 # ASSUMPTION: illustrative labor cost per hour for screen display
+cost_per_missed_fault_usd: 2500.0  # ASSUMPTION: illustrative unscheduled downtime/repair cost
+
+# Paths
+paths:
+  raw_csv: "data/raw/sensor.csv"
+  processed_features: "data/processed/pump_features.csv.gz"
+  events_csv: "data/processed/pump_events.csv"
+  model_file: "models/best_model.joblib"
+  model_metadata: "models/model_metadata.json"
+  outputs_dir: "outputs"
+  audit_log: "outputs/audit_log.csv"
+  ignored_periods: "outputs/ignored_periods.csv"
